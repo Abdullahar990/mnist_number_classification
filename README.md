@@ -2,7 +2,7 @@
 
 A small convolutional network, written as a Keras subclass model, that classifies handwritten digits.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ![Saved output of the notebook](output.png)
 
